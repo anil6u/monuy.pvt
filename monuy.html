@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Monuy Pvt. Ltd.</title>
+<meta name="claude:search" content="A website for the software company Monuy Pvt. Ltd. with services, sample projects, a company journey, a contact form and a demo login. Purple theme with a starry forest night scene.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#f4f0fd;--ink:#1f1147;--mute:#584d78;--v:#7c46ee;--deep:#33106e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#140a2b;--soft:#1d1039;--ink:#f1ecff;--mute:#bfb3e0;--v:#a57bff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#140a2b;--soft:#1d1039;--ink:#f1ecff;--mute:#bfb3e0;--v:#a57bff}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 Sora,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;padding-top:20px;font-size:14px}
+nav b{font-size:22px;margin-right:auto}
+.btn{display:inline-block;border:0;border-radius:40px;padding:12px 26px;font:600 14px Sora,sans-serif;background:#7c46ee;color:#fff;cursor:pointer}
+.white{background:#fff;color:#33106e}
+section{padding:72px 0}
+.soft{background:var(--soft)}
+h2{text-align:center;font-size:30px;color:var(--v);margin-bottom:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+#services .grid{counter-reset:s}
+.srv{counter-increment:s;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:30px;border-radius:18px;background:var(--bg);transition:.25s}
+.srv::before{content:'0' counter(s);font-size:32px;font-weight:800;line-height:1}
+.srv h3{color:var(--v);font-size:20px}
+.srv a{margin-top:auto;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#7c46ee;color:#fff;font-size:20px}
+.srv:hover,.srv:focus-within{background:linear-gradient(135deg,#7c46ee,#33106e);color:#fff;transform:translateY(-6px);box-shadow:0 14px 30px #7c46ee55}
+.srv:hover h3,.srv:focus-within h3{color:#fff}
+.srv:hover a,.srv:focus-within a{background:#fff;color:#33106e}
+.work{height:250px;border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:28px 20px 20px;background:linear-gradient(160deg,#2a1656,#0f0824)}
+.screen{width:75%;height:120px;border:6px solid #4a347d;border-radius:10px;background:linear-gradient(#a57bff 22%,#efe9ff 22%)}
+.phone{width:70px;border-radius:14px}
+.work .btn{width:100%;text-align:center}
+.time{position:relative;max-width:920px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:t}
+.time::before{content:'';position:absolute;top:22px;left:16%;right:16%;height:4px;background:linear-gradient(90deg,#c268dc,#7c46ee,#33106e)}
+.time>div{counter-increment:t;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.time>div::before{content:counter(t);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#7c46ee;color:#fff;font-weight:800;box-shadow:0 0 0 8px var(--soft);margin-bottom:22px;z-index:1}
+.time b{font-size:19px;color:var(--v);margin-bottom:10px}
+.time p{flex:1;width:100%;padding:22px;border-radius:18px;background:var(--bg);box-shadow:0 8px 24px #7c46ee22}
+@media(max-width:720px){.time{grid-template-columns:1fr;gap:34px}.time::before{display:none}}
+form{display:grid;gap:14px;max-width:480px;margin:auto}
+input,textarea{width:100%;padding:13px 18px;border-radius:24px;border:1px solid var(--v);background:var(--bg);color:var(--ink);font:14px Sora,sans-serif}
+footer{background:#33106e;color:#fff;text-align:center;padding:30px 22px;font-size:14px}
+.row{display:flex;justify-content:space-between;font-size:13px}
+.hero{background:radial-gradient(circle at 100% 0,#8b5cf655,transparent 38%)}
+nav a.btn{color:#fff}
+.hero .intro{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:64px 0}
+.intro h2{text-align:left;color:var(--ink);margin:0 0 8px;font-size:24px}
+h1{font-size:clamp(32px,5vw,52px);color:var(--v)}
+.intro p{margin:16px 0 26px;max-width:460px}
+.intro img{width:100%;max-width:340px;justify-self:center;border-radius:22px;transform:rotate(3deg);box-shadow:0 8px 30px #a855f755}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;text-align:center;padding:20px 0 50px;font-size:13px}
+.stats b{display:block;font-size:34px;color:var(--v)}
+@media(max-width:720px){.hero .intro{grid-template-columns:1fr}}
+#login{display:none;position:fixed;inset:0;z-index:5;overflow:auto;place-items:center;padding:20px;background:radial-gradient(#fff 1px,transparent 1.6px) 0 0/73px 89px,linear-gradient(#3b0f8f,#6a2ac4 55%,#c268dc)}
+#login:target{display:grid}
+#login svg{position:fixed;bottom:0;left:0;width:100%;height:55%}
+.card{position:relative;width:min(360px,100%);padding:32px;border-radius:16px;border:1px solid #ffffff55;background:#5b26b855;backdrop-filter:blur(14px);color:#fff}
+.card input{background:transparent;color:#fff;border-color:#ffffff66}
+.card input::placeholder{color:#ffffffcc}
+.card input[type=checkbox]{width:auto}
+.work svg{width:100%;height:150px}
+#admin{display:none;position:fixed;inset:0;z-index:6;overflow:auto;background:linear-gradient(135deg,#1b1530,#2c2640);color:#fff;padding-bottom:40px}
+#admin:target{display:block}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:24px}
+.tiles div,.pane{background:#ffffff14;border:1px solid #ffffff22;border-radius:16px;padding:18px}
+.tiles b{display:block;font-size:32px}
+.pane{margin-top:16px}
+.pane form{margin:12px 0 0}
+#bars{display:flex;gap:10px;align-items:flex-end;height:150px;margin-top:12px;font-size:11px;text-align:center}
+#bars div{flex:1}
+#bars i{display:block;background:#a57bff;border-radius:6px 6px 0 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:left;padding:10px;border-bottom:1px solid #ffffff22;white-space:nowrap}
+#contacts a{display:inline-block;margin:6px 12px;text-decoration:underline}
+</style></head><body>
+<header class="hero"><div class="wrap"><nav><b>Monuy</b><a href="#services">Services</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#contact">Contact</a><a class="btn" href="#login">Login</a></nav>
+<div class="intro"><div><h2>We are Monuy Pvt. Ltd.</h2><h1>Web Development + Software Design</h1><p>We build websites, mobile apps and custom software that help your business grow.</p><a class="btn" href="#contact">Get a free consultation</a></div>
+<img src="photo.jpg" alt="Monuy"></div>
+<div class="stats"><div><b>5+</b>Years of experience</div><div><b>90+</b>Projects completed</div><div><b>105+</b>Happy clients</div><div><b>15+</b>Honors and awards</div></div></div></header>
+<section class="soft" id="services"><div class="wrap"><h2>Our services</h2><div class="grid">
+<div class="srv"><h3>Web development</h3><p>Fast websites that look great on every screen.</p><a href="#contact" aria-label="Ask about web development">↗</a></div>
+<div class="srv"><h3>Mobile apps</h3><p>Easy-to-use apps for Android and iOS.</p><a href="#contact" aria-label="Ask about mobile apps">↗</a></div>
+<div class="srv"><h3>UI/UX design</h3><p>Screens your users understand at once.</p><a href="#contact" aria-label="Ask about UI/UX design">↗</a></div>
+<div class="srv"><h3>Custom software</h3><p>Billing, stock or CRM, built around your work.</p><a href="#contact" aria-label="Ask about custom software">↗</a></div>
+<div class="srv"><h3>SEO</h3><p>Help customers find your business on Google.</p><a href="#contact" aria-label="Ask about SEO">↗</a></div>
+<div class="srv"><h3>Support and analytics</h3><p>Care after launch, with traffic reports.</p><a href="#contact" aria-label="Ask about support and analytics">↗</a></div>
+</div></div></section>
+<section id="work"><div class="wrap"><h2>Sample projects</h2><div class="grid">
+<div class="work"><svg viewBox="0 0 200 130" role="img" aria-label="Online store screen"><rect width="200" height="122" rx="8" fill="#f4f0fd"/><path fill="#7c46ee" d="M0 8q0-8 8-8h184q8 0 8 8v16H0z"/><text x="10" y="16" font-size="10" fill="#fff">Shop</text><g fill="#fff"><rect x="10" y="34" width="54" height="76" rx="6"/><rect x="73" y="34" width="54" height="76" rx="6"/><rect x="136" y="34" width="54" height="76" rx="6"/></g><path fill="#f59e0b" d="M22 56h30l-4 26H26z"/><circle cx="100" cy="66" r="17" fill="#10b981"/><path fill="#ec4899" d="M148 54l10-6h10l10 6-6 10-3-2v22h-12V62l-3 2z"/><g fill="#7c46ee"><rect x="18" y="94" width="38" height="9" rx="4"/><rect x="81" y="94" width="38" height="9" rx="4"/><rect x="144" y="94" width="38" height="9" rx="4"/></g></svg><span class="btn">Online store</span></div>
+<div class="work"><svg viewBox="0 0 200 130" role="img" aria-label="Food delivery app screen"><rect x="60" width="80" height="130" rx="14" fill="#f4f0fd" stroke="#4a347d" stroke-width="5"/><rect x="70" y="12" width="60" height="12" rx="6" fill="#7c46ee"/><circle cx="100" cy="60" r="28" fill="#fff"/><circle cx="100" cy="60" r="21" fill="#f59e0b"/><g fill="#dc2626"><circle cx="92" cy="52" r="5"/><circle cx="110" cy="60" r="5"/><circle cx="95" cy="71" r="5"/></g><rect x="72" y="98" width="56" height="16" rx="8" fill="#10b981"/><text x="100" y="109" font-size="9" text-anchor="middle" fill="#fff">Order now</text></svg><span class="btn">Food delivery app</span></div>
+<div class="work"><svg viewBox="0 0 200 130" role="img" aria-label="Billing software screen"><rect width="200" height="122" rx="8" fill="#f4f0fd"/><rect x="10" y="10" width="85" height="102" rx="6" fill="#fff"/><text x="18" y="26" font-size="10" fill="#33106e">Invoice</text><path stroke="#bfb3e0" stroke-width="5" d="M18 40h68M18 53h54M18 66h68M18 79h44"/><rect x="46" y="90" width="40" height="13" rx="5" fill="#10b981"/><g fill="#7c46ee"><rect x="110" y="72" width="16" height="40"/><rect x="132" y="52" width="16" height="60"/><rect x="154" y="62" width="16" height="50"/><rect x="176" y="30" width="16" height="82"/></g></svg><span class="btn">Billing software</span></div>
+</div></div></section>
+<section class="soft" id="journey"><div class="wrap"><h2>Our journey</h2><div class="time">
+<div><b>The beginning</b><p>Add when and why the company started.</p></div>
+<div><b>First big project</b><p>Add the client’s problem and your solution.</p></div>
+<div><b>Today</b><p>Add your team and future goals.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><h2>Let’s talk</h2>
+<form id="cf"><input required placeholder="Your name" aria-label="Name"><input required type="tel" placeholder="Phone number" aria-label="Phone"><textarea rows="4" placeholder="What would you like to build?" aria-label="Message"></textarea><button class="btn">Send message</button><p id="m1" role="status"></p></form></div></section>
+<footer>Monuy Pvt. Ltd.<br>Add registered address and CIN here<div id="contacts"></div></footer>
+<div id="login"><svg viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#5a2bb5" d="M0 120L160 40 300 130 470 60 640 140 820 40 990 120 1100 60 1200 110V220H0Z"/>
+<path fill="#33106e" d="M0 220V130L40 70 80 150 130 90 180 170 240 120 290 180 370 110 430 185 520 150 600 190 690 140 750 185 830 100 890 170 960 110 1020 160 1090 60 1140 150 1170 100 1200 140V220Z"/></svg><div class="card"><form id="lf"><h2 style="color:#fff;margin:0">Login</h2><input required id="u" placeholder="Email or username" aria-label="Email or username"><input required id="p" type="password" placeholder="Password" aria-label="Password"><div class="row"><label><input type="checkbox"> Remember me</label><span>Forgot password</span></div><button class="btn white">Login</button><button type="button" class="btn" id="reg">Create account</button><a href="#top" style="text-align:center;font-size:13px">Back to home</a><p id="m2" role="status"></p></form></div></div>
+<div id="admin"><div class="wrap"><nav><b>Admin panel</b><a href="#top">Website</a><button class="btn" id="out">Logout</button></nav>
+<div class="tiles" id="tiles"></div><div class="pane"><h3>Logins in the last 7 days</h3><div id="bars"></div></div>
+<div class="pane"><h3>Add a user</h3><form id="add"><input id="nu" required placeholder="Email or username"><input id="np" required minlength="6" placeholder="Password (6+ characters)"><button class="btn">Add user</button><p id="m3" role="status"></p></form></div>
+<div class="pane scroll"><h3>Users</h3><table><thead><tr><th>User ID</th><th>Password</th><th>Logins</th><th>Last login</th><th></th></tr></thead><tbody id="users"></tbody></table></div></div></div>
+<script>
+const $=i=>document.getElementById(i);
+$('cf').onsubmit=async e=>{e.preventDefault();const f=e.target,[name,phone,message]=[...f.elements].map(x=>x.value);
+try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,phone,message})});const d=await r.json();$('m1').textContent=d.ok?'Message bhej diya gaya!':d.error;if(d.ok)f.reset()}catch(err){$('m1').textContent='Server se connect nahi hua.'}};
+const AID='anilmarval@5gmail.com',AH="4c88bb450faee230947131cba5abdd72d70e61ac30208369d5488b23e6ab97a1";
+let db={visits:0,users:{},log:[]},me=null;
+try{db=JSON.parse(localStorage.getItem('monuy'))||db;me=sessionStorage.getItem('me')}catch(e){}
+const save=()=>{try{localStorage.setItem('monuy',JSON.stringify(db))}catch(e){}};
+const hash=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const el=(t,x)=>{const n=document.createElement(t);n.textContent=x;return n};
+const session=v=>{me=v;try{v?sessionStorage.setItem('me',v):sessionStorage.removeItem('me')}catch(e){}};
+function render(){
+const c=$('contacts');c.replaceChildren();
+(me?[['Phone: 6350008276','tel:6350008276'],['Email: '+AID,'mailto:'+AID]]:[['Phone: 63••••••76 (login to view)','#login'],['Email: an•••••••@••••.com (login to view)','#login']]).forEach(([t,h])=>{const a=el('a',t);a.href=h;c.append(a)});
+if(me!==AID){if(location.hash==='#admin')location.hash='login';return}
+const list=Object.entries(db.users),days=[...Array(7)].map((_,i)=>new Date(Date.now()-(6-i)*864e5).toDateString());
+$('tiles').replaceChildren(...[['Visits',db.visits],['Users',list.length],['Total logins',db.log.length],['Logins today',db.log.filter(t=>new Date(t).toDateString()===days[6]).length]].map(([k,v])=>{const d=el('div',k);d.append(el('b',v));return d}));
+const n=days.map(d=>db.log.filter(t=>new Date(t).toDateString()===d).length),max=Math.max(1,...n);
+$('bars').replaceChildren(...days.map((d,i)=>{const x=el('div',''),b=el('i','');b.style.height=n[i]/max*110+'px';x.append(el('span',n[i]),b,el('span',d.slice(4,10)));return x}));
+$('users').replaceChildren(...list.map(([id,u])=>{const r=el('tr','');[id,'••••••',u.n,u.last?new Date(u.last).toLocaleString():'Never'].forEach(v=>r.append(el('td',v)));const x=el('button','Delete');x.className='btn';x.onclick=()=>{delete db.users[id];save();render()};const td=el('td','');td.append(x);r.append(td);return r}));
+}
+async function signIn(id){session(id);$('lf').reset();$('m2').textContent='';render();location.hash=id===AID?'admin':'contact'}
+async function addUser(id,pw){if(!id||pw.length<6)return 'Enter an ID and a password of 6+ characters.';if(id===AID||Object.hasOwn(db.users,id))return 'That ID already exists.';db.users[id]={h:await hash(pw),n:0,last:0};save();return ''}
+$('lf').onsubmit=async e=>{e.preventDefault();const id=$('u').value.trim().toLowerCase(),x=await hash($('p').value);
+if(id===AID&&x===AH)return signIn(id);
+const u=Object.hasOwn(db.users,id)&&db.users[id];if(!u||u.h!==x){$('m2').textContent='Wrong ID or password.';return}
+u.n++;u.last=Date.now();db.log.push(u.last);save();signIn(id)};
+$('reg').onclick=async()=>{const m=await addUser($('u').value.trim().toLowerCase(),$('p').value);$('m2').textContent=m||'Account created. Now press Login.'};
+$('add').onsubmit=async e=>{e.preventDefault();const m=await addUser($('nu').value.trim().toLowerCase(),$('np').value);$('m3').textContent=m||'User added.';if(!m)$('add').reset();render()};
+$('out').onclick=()=>{session(null);location.hash='login';render()};
+addEventListener('hashchange',render);
+db.visits++;save();render();
+</script></body></html>
